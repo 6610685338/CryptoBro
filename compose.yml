@@ -1,0 +1,5 @@
+services:
+  cli:
+    build: .
+    container_name: mycli-app
+    entrypoint: ["tail", "-f", "/dev/null"]
